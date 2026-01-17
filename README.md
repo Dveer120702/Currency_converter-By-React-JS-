@@ -1,3 +1,18 @@
+## Getting Started
+
+Follow the steps below to run the project locally.
+
+### 1. Open the project root directory
+Make sure you are in the root folder where `package.json` is located.
+
+### 2. Install dependencies
+npm install 
+
+
+To Run to code 
+# npm run dev
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
